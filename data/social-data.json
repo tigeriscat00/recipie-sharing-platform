@@ -1,0 +1,75 @@
+{
+  "recipes": [
+    {
+      "id": "a3be1505-6f79-4932-ba88-0fd98dbb0972",
+      "title": "fried eggs",
+      "author": "fun day",
+      "imageUrl": "https://www.bing.com/images/search?view=detailV2&ccid=3enQqGI8&id=FEE2444A0F7B4D0D0D45A77CC515092CEAA4F9F7&thid=OIP.3enQqGI8LaD9xMXUO0sX6wHaEJ&mediaurl=https%3a%2f%2fwww.mashed.com%2fimg%2fgallery%2fthe-trick-for-perfectly-runny-fried-eggs-makes-sense%2fl-intro-1683057606.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.dde9d0a8623c2da0fdc4c5d43b4b17eb%3frik%3d9%252fmk6iwJFcV8pw%26pid%3dImgRaw%26r%3d0&exph=896&expw=1600&q=fried+eggs&FORM=IRPRST&ck=69F31E516557CA78923F31A649FE2B28&selectedIndex=9&itb=0",
+      "videoUrl": "",
+      "ingredients": ["eggs", "frying pan", "oil"],
+      "instructions": "first heat up the pan\nsecond add oil\nlast  add the eggs",
+      "createdAt": "2026-05-01T19:07:21.513Z",
+      "likes": ["chefguest"],
+      "comments": []
+    },
+    {
+      "id": "fe838e84-499b-4c04-b03a-f4aba4bae379",
+      "title": "Creamy Garlic Pasta",
+      "author": "Ava",
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=1200&q=80",
+      "ingredients": [
+        "8 oz spaghetti",
+        "4 garlic cloves, minced",
+        "1 cup heavy cream",
+        "1/2 cup grated parmesan",
+        "Salt and black pepper"
+      ],
+      "instructions": "Cook pasta in salted water. Saute garlic, add cream, and simmer for 3 minutes. Stir in parmesan and season. Toss with pasta and serve warm.",
+      "createdAt": "2026-05-01T17:33:54.006Z",
+      "likes": ["Noah", "chefguest"],
+      "comments": [
+        {
+          "id": "e93f4d5f-cc6e-421d-aa75-e3ce1dfa267e",
+          "author": "ChefGuest",
+          "text": "thaat looks delicious",
+          "createdAt": "2026-05-01T23:38:08.865Z"
+        }
+      ]
+    },
+    {
+      "id": "ad303216-2882-4934-b7be-d9d39a08754d",
+      "title": "Sheet Pan Lemon Chicken",
+      "author": "Noah",
+      "imageUrl": "https://images.unsplash.com/photo-1598514982841-1bf74e9f2c5f?auto=format&fit=crop&w=1200&q=80",
+      "ingredients": [
+        "4 chicken thighs",
+        "1 lemon, sliced",
+        "1 lb baby potatoes",
+        "2 tbsp olive oil",
+        "1 tsp dried oregano"
+      ],
+      "instructions": "Toss chicken and potatoes with oil and oregano. Arrange on a sheet pan with lemon slices. Roast at 425F until chicken reaches 165F and potatoes are tender.",
+      "createdAt": "2026-05-01T17:33:54.006Z",
+      "likes": ["Ava", "Mia", "chefguest"],
+      "comments": [
+        {
+          "id": "aa95a8cc-5f4a-4fa3-8bbe-b9d11ac8d26c",
+          "author": "Mia",
+          "text": "Tried this last night and it was amazing.",
+          "createdAt": "2026-05-01T17:33:54.006Z"
+        },
+        {
+          "id": "96106bfe-a352-4ebd-a953-b396e607afa8",
+          "author": "ChefGuest",
+          "text": "amazing",
+          "createdAt": "2026-05-01T23:38:24.954Z"
+        }
+      ]
+    }
+  ],
+  "follows": {
+    "Mia": ["Ava"],
+    "Noah": ["Ava"],
+    "chefguest": ["fun day", "Ava", "Noah"]
+  }
+}

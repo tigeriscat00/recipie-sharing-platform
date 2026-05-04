@@ -1,0 +1,30 @@
+[
+  {
+    "id": "02cf4550-64c7-4d02-87c4-a16e329c8595",
+    "title": "Creamy Garlic Pasta",
+    "author": "Ava",
+    "ingredients": [
+      "8 oz spaghetti",
+      "4 garlic cloves, minced",
+      "1 cup heavy cream",
+      "1/2 cup grated parmesan",
+      "Salt and black pepper"
+    ],
+    "instructions": "Cook pasta in salted water. Saute garlic, add cream, and simmer for 3 minutes. Stir in parmesan and season. Toss with pasta and serve warm.",
+    "createdAt": "2026-05-01T17:28:29.575Z"
+  },
+  {
+    "id": "9be81077-5e95-4075-b107-24d32a821f5b",
+    "title": "Sheet Pan Lemon Chicken",
+    "author": "Noah",
+    "ingredients": [
+      "4 chicken thighs",
+      "1 lemon, sliced",
+      "1 lb baby potatoes",
+      "2 tbsp olive oil",
+      "1 tsp dried oregano"
+    ],
+    "instructions": "Toss chicken and potatoes with oil and oregano. Arrange on a sheet pan with lemon slices. Roast at 425F until chicken reaches 165F and potatoes are tender.",
+    "createdAt": "2026-05-01T17:28:29.575Z"
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "invites": [
+    {
+      "id": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "ChefGuest",
+      "to": "happy",
+      "status": "accepted",
+      "createdAt": "2026-05-04T02:32:07.675Z"
+    }
+  ],
+  "signals": [
+    {
+      "id": "8c45d724-8255-440c-a134-45158c46ee0c",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "ChefGuest",
+      "type": "offer",
+      "payload": {
+        "sdp": "v=0\r\no=- 7546470393307473205 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0 1\r\na=extmap-allow-mixed\r\na=msid-semantic: WMS 5ea0b2cd-b5b7-4900-9674-c11f29df1e28\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:4awe\r\na=ice-pwd:Uvz0ZH/F04nOc/UvaijLFhyV\r\na=ice-options:trickle\r\na=fingerprint:sha-256 B3:88:90:15:BA:0B:99:09:5D:C8:FC:1B:04:C8:00:A2:B6:80:63:18:39:8C:C3:E9:3D:89:D5:83:0C:81:19:9D\r\na=setup:actpass\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=sendrecv\r\na=msid:5ea0b2cd-b5b7-4900-9674-c11f29df1e28 a221a304-548a-4ad7-bb7f-f0b48d625354\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\na=rtpmap:9 G722/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:562367280 cname:MbD5uKEq31AGpzBC\r\na=ssrc:562367280 msid:5ea0b2cd-b5b7-4900-9674-c11f29df1e28 a221a304-548a-4ad7-bb7f-f0b48d625354\r\nm=video 9 UDP/TLS/RTP/SAVPF 96 97 103 104 107 108 109 114 115 116 117 118 39 40 45 46 98 99 100 101 119 120 49 50 123 124 125\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:4awe\r\na=ice-pwd:Uvz0ZH/F04nOc/UvaijLFhyV\r\na=ice-options:trickle\r\na=fingerprint:sha-256 B3:88:90:15:BA:0B:99:09:5D:C8:FC:1B:04:C8:00:A2:B6:80:63:18:39:8C:C3:E9:3D:89:D5:83:0C:81:19:9D\r\na=setup:actpass\r\na=mid:1\r\na=extmap:14 urn:ietf:params:rtp-hdrext:toffset\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:13 urn:3gpp:video-orientation\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:5 http://www.webrtc.org/experiments/rtp-hdrext/playout-delay\r\na=extmap:6 http://www.webrtc.org/experiments/rtp-hdrext/video-content-type\r\na=extmap:7 http://www.webrtc.org/experiments/rtp-hdrext/video-timing\r\na=extmap:8 http://www.webrtc.org/experiments/rtp-hdrext/color-space\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=extmap:10 urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id\r\na=extmap:11 urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id\r\na=sendrecv\r\na=msid:5ea0b2cd-b5b7-4900-9674-c11f29df1e28 eef67665-9f80-40f5-ac52-d1d15072f395\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:96 VP8/90000\r\na=rtcp-fb:96 goog-remb\r\na=rtcp-fb:96 transport-cc\r\na=rtcp-fb:96 ccm fir\r\na=rtcp-fb:96 nack\r\na=rtcp-fb:96 nack pli\r\na=rtpmap:97 rtx/90000\r\na=fmtp:97 apt=96\r\na=rtpmap:103 H264/90000\r\na=rtcp-fb:103 goog-remb\r\na=rtcp-fb:103 transport-cc\r\na=rtcp-fb:103 ccm fir\r\na=rtcp-fb:103 nack\r\na=rtcp-fb:103 nack pli\r\na=fmtp:103 level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=42001f\r\na=rtpmap:104 rtx/90000\r\na=fmtp:104 apt=103\r\na=rtpmap:107 H264/90000\r\na=rtcp-fb:107 goog-remb\r\na=rtcp-fb:107 transport-cc\r\na=rtcp-fb:107 ccm fir\r\na=rtcp-fb:107 nack\r\na=rtcp-fb:107 nack pli\r\na=fmtp:107 level-asymmetry-allowed=1;packetization-mode=0;profile-level-id=42001f\r\na=rtpmap:108 rtx/90000\r\na=fmtp:108 apt=107\r\na=rtpmap:109 H264/90000\r\na=rtcp-fb:109 goog-remb\r\na=rtcp-fb:109 transport-cc\r\na=rtcp-fb:109 ccm fir\r\na=rtcp-fb:109 nack\r\na=rtcp-fb:109 nack pli\r\na=fmtp:109 level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=42e01f\r\na=rtpmap:114 rtx/90000\r\na=fmtp:114 apt=109\r\na=rtpmap:115 H264/90000\r\na=rtcp-fb:115 goog-remb\r\na=rtcp-fb:115 transport-cc\r\na=rtcp-fb:115 ccm fir\r\na=rtcp-fb:115 nack\r\na=rtcp-fb:115 nack pli\r\na=fmtp:115 level-asymmetry-allowed=1;packetization-mode=0;profile-level-id=42e01f\r\na=rtpmap:116 rtx/90000\r\na=fmtp:116 apt=115\r\na=rtpmap:117 H264/90000\r\na=rtcp-fb:117 goog-remb\r\na=rtcp-fb:117 transport-cc\r\na=rtcp-fb:117 ccm fir\r\na=rtcp-fb:117 nack\r\na=rtcp-fb:117 nack pli\r\na=fmtp:117 level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=4d001f\r\na=rtpmap:118 rtx/90000\r\na=fmtp:118 apt=117\r\na=rtpmap:39 H264/90000\r\na=rtcp-fb:39 goog-remb\r\na=rtcp-fb:39 transport-cc\r\na=rtcp-fb:39 ccm fir\r\na=rtcp-fb:39 nack\r\na=rtcp-fb:39 nack pli\r\na=fmtp:39 level-asymmetry-allowed=1;packetization-mode=0;profile-level-id=4d001f\r\na=rtpmap:40 rtx/90000\r\na=fmtp:40 apt=39\r\na=rtpmap:45 AV1/90000\r\na=rtcp-fb:45 goog-remb\r\na=rtcp-fb:45 transport-cc\r\na=rtcp-fb:45 ccm fir\r\na=rtcp-fb:45 nack\r\na=rtcp-fb:45 nack pli\r\na=fmtp:45 level-idx=5;profile=0;tier=0\r\na=rtpmap:46 rtx/90000\r\na=fmtp:46 apt=45\r\na=rtpmap:98 VP9/90000\r\na=rtcp-fb:98 goog-remb\r\na=rtcp-fb:98 transport-cc\r\na=rtcp-fb:98 ccm fir\r\na=rtcp-fb:98 nack\r\na=rtcp-fb:98 nack pli\r\na=fmtp:98 profile-id=0\r\na=rtpmap:99 rtx/90000\r\na=fmtp:99 apt=98\r\na=rtpmap:100 VP9/90000\r\na=rtcp-fb:100 goog-remb\r\na=rtcp-fb:100 transport-cc\r\na=rtcp-fb:100 ccm fir\r\na=rtcp-fb:100 nack\r\na=rtcp-fb:100 nack pli\r\na=fmtp:100 profile-id=2\r\na=rtpmap:101 rtx/90000\r\na=fmtp:101 apt=100\r\na=rtpmap:119 H264/90000\r\na=rtcp-fb:119 goog-remb\r\na=rtcp-fb:119 transport-cc\r\na=rtcp-fb:119 ccm fir\r\na=rtcp-fb:119 nack\r\na=rtcp-fb:119 nack pli\r\na=fmtp:119 level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=64001f\r\na=rtpmap:120 rtx/90000\r\na=fmtp:120 apt=119\r\na=rtpmap:49 H265/90000\r\na=rtcp-fb:49 goog-remb\r\na=rtcp-fb:49 transport-cc\r\na=rtcp-fb:49 ccm fir\r\na=rtcp-fb:49 nack\r\na=rtcp-fb:49 nack pli\r\na=fmtp:49 level-id=156;profile-id=1;tier-flag=0;tx-mode=SRST\r\na=rtpmap:50 rtx/90000\r\na=fmtp:50 apt=49\r\na=rtpmap:123 red/90000\r\na=rtpmap:124 rtx/90000\r\na=fmtp:124 apt=123\r\na=rtpmap:125 ulpfec/90000\r\na=ssrc-group:FID 3009406453 700835307\r\na=ssrc:3009406453 cname:MbD5uKEq31AGpzBC\r\na=ssrc:3009406453 msid:5ea0b2cd-b5b7-4900-9674-c11f29df1e28 eef67665-9f80-40f5-ac52-d1d15072f395\r\na=ssrc:700835307 cname:MbD5uKEq31AGpzBC\r\na=ssrc:700835307 msid:5ea0b2cd-b5b7-4900-9674-c11f29df1e28 eef67665-9f80-40f5-ac52-d1d15072f395\r\n",
+        "type": "offer"
+      },
+      "createdAt": "2026-05-04T02:34:47.435Z"
+    },
+    {
+      "id": "5534f4da-60b5-4a9f-b188-5ffb7440b08f",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "ChefGuest",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1367569241 1 udp 2122262783 2600:1700:22b0:9910:fc60:70c0:a522:9a06 62370 typ host generation 0 ufrag 4awe network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "4awe"
+      },
+      "createdAt": "2026-05-04T02:34:47.698Z"
+    },
+    {
+      "id": "4b01dd48-9656-4c72-a965-a5d3031147c2",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "ChefGuest",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1367569241 1 udp 2122262783 2600:1700:22b0:9910:fc60:70c0:a522:9a06 51541 typ host generation 0 ufrag 4awe network-id 2 network-cost 10",
+        "sdpMid": "1",
+        "sdpMLineIndex": 1,
+        "usernameFragment": "4awe"
+      },
+      "createdAt": "2026-05-04T02:34:48.349Z"
+    },
+    {
+      "id": "d5b627a9-0aed-4239-bc60-0c1955721a80",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "ChefGuest",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2816106828 1 udp 1685987071 107.135.97.97 56012 typ srflx raddr 192.168.1.207 rport 56012 generation 0 ufrag 4awe network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "4awe"
+      },
+      "createdAt": "2026-05-04T02:34:50.666Z"
+    },
+    {
+      "id": "0b77398b-62d7-4a69-813b-7e0522e2a74d",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "ChefGuest",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1985962730 1 tcp 1518214911 192.168.1.207 9 typ host tcptype active generation 0 ufrag 4awe network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "4awe"
+      },
+      "createdAt": "2026-05-04T02:34:51.363Z"
+    },
+    {
+      "id": "29e21d9e-8118-44cd-ba92-a480ddc3fff1",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "ChefGuest",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:793547201 1 tcp 1518283007 2600:1700:22b0:9910:fc60:70c0:a522:9a06 9 typ host tcptype active generation 0 ufrag 4awe network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "4awe"
+      },
+      "createdAt": "2026-05-04T02:34:52.012Z"
+    },
+    {
+      "id": "43994f29-ffc8-4054-b9bd-53526fb87971",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "ChefGuest",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:1985962730 1 tcp 1518214911 192.168.1.207 9 typ host tcptype active generation 0 ufrag 4awe network-id 1 network-cost 10",
+        "sdpMid": "1",
+        "sdpMLineIndex": 1,
+        "usernameFragment": "4awe"
+      },
+      "createdAt": "2026-05-04T02:34:52.150Z"
+    },
+    {
+      "id": "dc50c139-5203-4070-9bed-e395529420ea",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "happy",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:2334516514 1 udp 1685987071 107.135.97.97 51833 typ srflx raddr 192.168.1.207 rport 51833 generation 0 ufrag 96oc network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "96oc"
+      },
+      "createdAt": "2026-05-04T02:34:52.565Z"
+    },
+    {
+      "id": "7669e510-a268-4ba6-b4e0-4431725138ec",
+      "roomId": "3bf833b0-81f3-4791-a777-0496f23ee8ad",
+      "from": "happy",
+      "type": "ice",
+      "payload": {
+        "candidate": "candidate:62068143 1 tcp 1518283007 2600:1700:22b0:9910:fc60:70c0:a522:9a06 9 typ host tcptype active generation 0 ufrag 96oc network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "96oc"
+      },
+      "createdAt": "2026-05-04T02:34:52.914Z"
+    }
+  ]
+}

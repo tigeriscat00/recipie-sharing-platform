@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Foodstagram
+
+A social recipe sharing platform built with Next.js and Tailwind CSS.
+
+## Features
+
+- Public recipe feed (`/foodstagram`)
+- Post recipes with photos and tutorial video links
+- In-app camera recorder for creating tutorial clips
+- Likes, comments, follow system, and profile stats
+- Built-in music player from YouTube links
+- **Meet up**: invite another user, accept, then join a browser video room (WebRTC demo)
+- SEO + launch-ready metadata, robots, sitemap, and web manifest
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies and run the development server:
 
 ```bash
+cd recipie-sharing-platform
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Keep that terminal **open** while you use the app. Then open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- [http://127.0.0.1:3000/foodstagram](http://127.0.0.1:3000/foodstagram)  
+- or [http://localhost:3000/foodstagram](http://localhost:3000/foodstagram)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+If the browser says the site cannot be reached, the dev server is not running or you are not in the project folder (running `npm` from your home directory will not start Foodstagram).
 
-## Learn More
+**Troubleshooting:** Always use `http://localhost:3000` (or your deployed HTTPS URL).  
+Do not open files from `android/` or `.next/` directly in Chrome — that can cause errors like `require is not defined`. The native shell uses `capacitor.config.ts` `server.url` to load your dev server; `webDir` is `public` only.
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/app/page.tsx`: Redirects to `/foodstagram`
+- `src/app/foodstagram/page.tsx`: Main social feed experience
+- `src/app/layout.tsx`: App layout and metadata
+- `src/app/manifest.ts`: PWA manifest
+- `src/app/robots.ts`: Search engine crawl rules
+- `src/app/sitemap.ts`: Sitemap for indexing
+- `src/app/globals.css`: Global styles and Tailwind import
+- `src/app/meetup/[roomId]/`: Video meetup room (after invite accepted)
+- `src/lib/meetup-store.ts` + `src/app/api/meetup/*`: Invites and WebRTC signaling (JSON file)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Launch Setup
 
-## Deploy on Vercel
+Set your public production URL before deploy:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+NEXT_PUBLIC_SITE_URL=https://your-domain.com
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This value is used by metadata, canonical links, robots, and sitemap output.
+
+## Next Steps
+
+- Deploy to Vercel/Render/Netlify with a public domain
+- Submit domain and sitemap to Google Search Console
+- Add user authentication (Auth.js/Clerk/Supabase Auth)
+- Replace JSON storage with production database
+- Add cloud storage for uploaded media
+
+## Scripts
+
+- `npm run dev`: Start development server
+- `npm run build`: Build for production
+- `npm run start`: Start production server
+- `npm run lint`: Run Biome checks
+- `npm run mobile:sync`: Sync web + native Capacitor projects
+- `npm run mobile:open:ios`: Open iOS project in Xcode
+- `npm run mobile:open:android`: Open Android project in Android Studio
+
+## Phase 2: Mobile Shell
+
+Capacitor has been scaffolded for both iOS and Android.
+
+- Config file: `capacitor.config.ts`
+- Native projects: `ios/` and `android/`
+
+Before syncing mobile shells, run a web build:
+
+```bash
+npm run build
+npm run mobile:sync
+```
